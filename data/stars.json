@@ -1,11 +1,24 @@
 [
   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "language": "TypeScript",
+    "topics": [],
+    "stars": 13924,
+    "archived": false,
+    "pushed_at": "2026-12-14T11:16:33Z",
+    "homepage": "",
+    "license": "AGPL-3.0",
+    "starred_at": "2026-12-14T03:12:03Z"
+  },
+  {
     "full_name": "echoezy9527/christmas-tree-generated-by-gemini-3",
     "url": "https://github.com/echoezy9527/christmas-tree-generated-by-gemini-3",
     "description": "（原作者）Gemini3 生成的手势控制3D粒子圣诞树",
     "language": "HTML",
     "topics": [],
-    "stars": 178,
+    "stars": 180,
     "archived": false,
     "pushed_at": "2026-12-10T11:46:41Z",
     "homepage": "",
@@ -18,7 +31,7 @@
     "description": ":books: PUA 书籍",
     "language": "",
     "topics": [],
-    "stars": 640,
+    "stars": 641,
     "archived": false,
     "pushed_at": "2019-01-29T09:31:39Z",
     "homepage": "",
@@ -38,7 +51,7 @@
       "threejs",
       "websocket"
     ],
-    "stars": 250,
+    "stars": 252,
     "archived": false,
     "pushed_at": "2026-12-12T10:42:52Z",
     "homepage": "https://scroll-remote.shizaishiwo.com",
@@ -57,7 +70,7 @@
       "gpt-4",
       "large-language-models"
     ],
-    "stars": 71773,
+    "stars": 71784,
     "archived": false,
     "pushed_at": "2026-01-25T12:33:10Z",
     "homepage": "https://github.com/binary-husky/gpt_academic/wiki/online",
@@ -77,9 +90,9 @@
       "multiagent",
       "react-flow"
     ],
-    "stars": 157248,
+    "stars": 157274,
     "archived": false,
-    "pushed_at": "2026-12-13T01:59:44Z",
+    "pushed_at": "2026-12-14T02:47:55Z",
     "homepage": "http://www.langflow.org",
     "license": "MIT",
     "starred_at": "2026-11-24T02:52:30Z"
@@ -110,9 +123,9 @@
       "uikit",
       "windsurf-ai"
     ],
-    "stars": 163136,
+    "stars": 163562,
     "archived": false,
-    "pushed_at": "2026-12-12T22:07:04Z",
+    "pushed_at": "2026-12-13T13:04:24Z",
     "homepage": "https://www.uupm.cc/",
     "license": "MIT",
     "starred_at": "2026-11-24T02:43:55Z"
@@ -142,9 +155,9 @@
       "prompts-chat",
       "typescript"
     ],
-    "stars": 179932,
+    "stars": 180002,
     "archived": false,
-    "pushed_at": "2026-12-12T07:00:13Z",
+    "pushed_at": "2026-12-14T09:30:28Z",
     "homepage": "https://prompts.chat",
     "license": "NOASSERTION",
     "starred_at": "2026-11-24T02:26:49Z"
@@ -175,9 +188,9 @@
       "software",
       "streaming"
     ],
-    "stars": 25600,
+    "stars": 25676,
     "archived": false,
-    "pushed_at": "2026-12-13T07:53:22Z",
+    "pushed_at": "2026-12-14T04:20:21Z",
     "homepage": "https://gd.xychr.com/",
     "license": "GPL-3.0",
     "starred_at": "2026-11-20T09:17:47Z"
@@ -201,9 +214,9 @@
       "step",
       "stl"
     ],
-    "stars": 6283,
+    "stars": 6292,
     "archived": false,
-    "pushed_at": "2026-12-12T21:48:23Z",
+    "pushed_at": "2026-12-13T12:55:58Z",
     "homepage": "https://cadquery.org",
     "license": "NOASSERTION",
     "starred_at": "2026-11-20T06:59:57Z"
@@ -222,7 +235,7 @@
       "saas",
       "spreadsheet"
     ],
-    "stars": 10834,
+    "stars": 10901,
     "archived": false,
     "pushed_at": "2026-12-06T06:53:47Z",
     "homepage": "",
@@ -256,9 +269,9 @@
       "swift",
       "web"
     ],
-    "stars": 58887,
+    "stars": 58903,
     "archived": false,
-    "pushed_at": "2026-12-13T10:50:11Z",
+    "pushed_at": "2026-12-14T11:37:41Z",
     "homepage": "https://appwrite.io",
     "license": "BSD-3-Clause",
     "starred_at": "2026-11-19T07:32:19Z"
@@ -289,7 +302,7 @@
       "ai-research-assistant",
       "multi-agent-systems"
     ],
-    "stars": 7654,
+    "stars": 7687,
     "archived": false,
     "pushed_at": "2026-12-09T04:20:30Z",
     "homepage": "https://yiwen-song.github.io/paper_orchestra/",
@@ -323,9 +336,9 @@
       "workflow-automation",
       "workflow-engine"
     ],
-    "stars": 6670,
+    "stars": 6720,
     "archived": false,
-    "pushed_at": "2026-12-13T09:13:30Z",
+    "pushed_at": "2026-12-14T11:30:11Z",
     "homepage": "https://loopforge.cn",
     "license": "NOASSERTION",
     "starred_at": "2026-11-16T08:41:43Z"
@@ -357,9 +370,9 @@
       "workspace",
       "xlsx"
     ],
-    "stars": 32635,
+    "stars": 32645,
     "archived": false,
-    "pushed_at": "2026-12-13T02:17:46Z",
+    "pushed_at": "2026-12-14T11:34:14Z",
     "homepage": "https://univer.ai",
     "license": "Apache-2.0",
     "starred_at": "2026-11-16T08:05:20Z"
@@ -370,7 +383,7 @@
     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
     "language": "TypeScript",
     "topics": [],
-    "stars": 17957,
+    "stars": 18046,
     "archived": false,
     "pushed_at": "2026-12-12T00:25:22Z",
     "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
@@ -383,9 +396,9 @@
     "description": "Keep your coding agent up to date with the latest web best practices",
     "language": "TypeScript",
     "topics": [],
-    "stars": 12902,
+    "stars": 12932,
     "archived": false,
-    "pushed_at": "2026-12-12T11:55:54Z",
+    "pushed_at": "2026-12-14T11:00:37Z",
     "homepage": "https://goo.gle/modern-web-guidance",
     "license": "Apache-2.0",
     "starred_at": "2026-11-13T09:36:38Z"
@@ -396,7 +409,7 @@
     "description": "Keep your coding agent up to date with the latest web best practices",
     "language": "",
     "topics": [],
-    "stars": 30457,
+    "stars": 30580,
     "archived": false,
     "pushed_at": "2026-12-07T15:00:41Z",
     "homepage": "https://goo.gle/modern-web-guidance",
@@ -418,9 +431,9 @@
       "mcp",
       "model-context-protocol"
     ],
-    "stars": 8422,
+    "stars": 8435,
     "archived": false,
-    "pushed_at": "2026-12-13T02:44:25Z",
+    "pushed_at": "2026-12-14T09:25:50Z",
     "homepage": "https://homeassistant-ai.github.io/ha-mcp/",
     "license": "MIT",
     "starred_at": "2026-11-12T09:52:18Z"
@@ -431,9 +444,9 @@
     "description": "An open source design system that's fully customizable and agent ready",
     "language": "TypeScript",
     "topics": [],
-    "stars": 36133,
+    "stars": 36226,
     "archived": false,
-    "pushed_at": "2026-12-13T10:53:09Z",
+    "pushed_at": "2026-12-14T11:34:33Z",
     "homepage": "http://astryx.atmeta.com",
     "license": "MIT",
     "starred_at": "2026-11-11T02:42:08Z"
@@ -444,7 +457,7 @@
     "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.",
     "language": "Kotlin",
     "topics": [],
-    "stars": 14661,
+    "stars": 14686,
     "archived": false,
     "pushed_at": "2026-12-04T14:27:25Z",
     "homepage": "https://shihabal3amri.github.io/DiPlay/",
@@ -457,9 +470,9 @@
     "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
     "language": "Kotlin",
     "topics": [],
-    "stars": 14669,
+    "stars": 14748,
     "archived": false,
-    "pushed_at": "2026-12-10T12:02:27Z",
+    "pushed_at": "2026-12-13T11:42:45Z",
     "homepage": "https://aerial.qust.me",
     "license": "MIT",
     "starred_at": "2026-11-04T09:51:44Z"
@@ -491,7 +504,7 @@
       "video-converter",
       "windows"
     ],
-    "stars": 35858,
+    "stars": 36116,
     "archived": false,
     "pushed_at": "2026-12-11T12:21:45Z",
     "homepage": "https://filee.sh",
@@ -517,7 +530,7 @@
       "mcp",
       "rust"
     ],
-    "stars": 28902,
+    "stars": 28984,
     "archived": false,
     "pushed_at": "2026-12-13T10:53:05Z",
     "homepage": "https://agent-browser.dev/desktop",
@@ -536,9 +549,9 @@
       "math",
       "python"
     ],
-    "stars": 43982,
+    "stars": 44056,
     "archived": false,
-    "pushed_at": "2026-12-07T22:36:44Z",
+    "pushed_at": "2026-12-13T12:14:15Z",
     "homepage": "https://www.manim.community",
     "license": "MIT",
     "starred_at": "2026-10-30T08:24:31Z"
@@ -565,9 +578,9 @@
       "tables",
       "xlsx"
     ],
-    "stars": 71909,
+    "stars": 71945,
     "archived": false,
-    "pushed_at": "2026-12-12T03:27:59Z",
+    "pushed_at": "2026-12-14T09:57:08Z",
     "homepage": "https://docling-project.github.io/docling",
     "license": "MIT",
     "starred_at": "2026-10-14T07:20:36Z"
@@ -582,9 +595,9 @@
       "browser-use",
       "dsh-plugin"
     ],
-    "stars": 11067,
+    "stars": 11079,
     "archived": false,
-    "pushed_at": "2026-12-13T09:11:25Z",
+    "pushed_at": "2026-12-14T11:28:03Z",
     "homepage": "",
     "license": "MIT",
     "starred_at": "2026-09-29T05:34:47Z"
@@ -614,9 +627,9 @@
       "web-automation",
       "web-scraping"
     ],
-    "stars": 123345,
+    "stars": 123438,
     "archived": false,
-    "pushed_at": "2026-12-12T03:48:42Z",
+    "pushed_at": "2026-12-14T11:26:35Z",
     "homepage": "https://browser-use.com",
     "license": "MIT",
     "starred_at": "2026-09-09T02:25:36Z"
@@ -648,9 +661,9 @@
       "video-editor",
       "video-generation"
     ],
-    "stars": 100999,
+    "stars": 102584,
     "archived": false,
-    "pushed_at": "2026-12-13T10:47:28Z",
+    "pushed_at": "2026-12-14T11:32:38Z",
     "homepage": "https://hyperframes.studio",
     "license": "Apache-2.0",
     "starred_at": "2026-09-08T07:41:50Z"
@@ -670,9 +683,9 @@
       "peer-review",
       "prompt-engineering"
     ],
-    "stars": 60617,
+    "stars": 60751,
     "archived": false,
-    "pushed_at": "2026-12-13T07:59:07Z",
+    "pushed_at": "2026-12-14T05:42:42Z",
     "homepage": "https://buymeacoffee.com/crucify020v",
     "license": "NOASSERTION",
     "starred_at": "2026-09-08T07:02:39Z"
@@ -703,9 +716,9 @@
       "voicestudio",
       "workflow"
     ],
-    "stars": 126650,
+    "stars": 127436,
     "archived": false,
-    "pushed_at": "2026-12-12T20:54:50Z",
+    "pushed_at": "2026-12-14T04:34:30Z",
     "homepage": "https://voicestudio.sh",
     "license": "AGPL-3.0",
     "starred_at": "2026-09-03T09:03:36Z"
@@ -716,7 +729,7 @@
     "description": "《语法俱乐部》- 旋元佑",
     "language": "Shell",
     "topics": [],
-    "stars": 2344,
+    "stars": 2345,
     "archived": false,
     "pushed_at": "2026-12-05T23:13:04Z",
     "homepage": "https://llwslc.github.io/grammar-club/",
@@ -729,7 +742,7 @@
     "description": "Download videos from almost any website. Lightweight, self-hosted media downloader with a clean web UI.",
     "language": "HTML",
     "topics": [],
-    "stars": 11303,
+    "stars": 11306,
     "archived": false,
     "pushed_at": "2026-07-09T17:49:44Z",
     "homepage": "",
@@ -747,7 +760,7 @@
       "explanatory-math-videos",
       "python"
     ],
-    "stars": 97678,
+    "stars": 97727,
     "archived": false,
     "pushed_at": "2026-09-09T16:23:48Z",
     "homepage": "",
@@ -760,9 +773,9 @@
     "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
     "language": "TypeScript",
     "topics": [],
-    "stars": 47099,
+    "stars": 47231,
     "archived": false,
-    "pushed_at": "2026-12-13T02:59:18Z",
+    "pushed_at": "2026-12-14T10:43:58Z",
     "homepage": "",
     "license": "MIT",
     "starred_at": "2026-09-01T09:49:16Z"
@@ -788,7 +801,7 @@
       "slide-generator",
       "slides"
     ],
-    "stars": 11809,
+    "stars": 11831,
     "archived": false,
     "pushed_at": "2026-11-06T08:26:30Z",
     "homepage": "",
@@ -806,7 +819,7 @@
       "python",
       "rag"
     ],
-    "stars": 147906,
+    "stars": 148055,
     "archived": false,
     "pushed_at": "2026-12-11T20:29:35Z",
     "homepage": "https://www.theunwindai.com",
@@ -840,9 +853,9 @@
       "tutorial",
       "typescript"
     ],
-    "stars": 83136,
+    "stars": 83219,
     "archived": false,
-    "pushed_at": "2026-12-13T02:14:53Z",
+    "pushed_at": "2026-12-14T10:49:28Z",
     "homepage": "https://aiengineeringfromscratch.com",
     "license": "MIT",
     "starred_at": "2026-08-25T05:53:30Z"
@@ -874,9 +887,9 @@
       "vite",
       "work-management"
     ],
-    "stars": 64185,
+    "stars": 64226,
     "archived": false,
-    "pushed_at": "2026-12-13T08:06:41Z",
+    "pushed_at": "2026-12-14T11:29:59Z",
     "homepage": "http://plane.so",
     "license": "AGPL-3.0",
     "starred_at": "2026-08-25T03:16:32Z"
@@ -898,9 +911,9 @@
       "skills",
       "workflow-automation"
     ],
-    "stars": 36635,
+    "stars": 36664,
     "archived": false,
-    "pushed_at": "2026-12-07T03:32:05Z",
+    "pushed_at": "2026-12-14T10:29:22Z",
     "homepage": "https://gpt-image2.canghe.ai",
     "license": "MIT",
     "starred_at": "2026-08-24T03:57:42Z"
@@ -920,7 +933,7 @@
       "subagent-driven-development",
       "superpowers"
     ],
-    "stars": 337040,
+    "stars": 337584,
     "archived": false,
     "pushed_at": "2026-12-12T00:33:23Z",
     "homepage": "",
@@ -939,9 +952,9 @@
       "dsh",
       "dsh-plugin"
     ],
-    "stars": 26600,
+    "stars": 26647,
     "archived": false,
-    "pushed_at": "2026-12-13T03:34:07Z",
+    "pushed_at": "2026-12-13T22:56:02Z",
     "homepage": "https://awesome-dsh-plugin.com",
     "license": "CC0-1.0",
     "starred_at": "2026-08-19T03:29:37Z"
@@ -1001,9 +1014,9 @@
       "system-design",
       "visualization"
     ],
-    "stars": 109246,
+    "stars": 109980,
     "archived": false,
-    "pushed_at": "2026-12-13T06:20:34Z",
+    "pushed_at": "2026-12-14T05:25:36Z",
     "homepage": "https://archify.si",
     "license": "Apache-2.0",
     "starred_at": "2026-08-18T09:27:52Z"
@@ -1014,7 +1027,7 @@
     "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
     "language": "Shell",
     "topics": [],
-    "stars": 174641,
+    "stars": 175343,
     "archived": false,
     "pushed_at": "2026-12-03T17:06:38Z",
     "homepage": "",
@@ -1030,7 +1043,7 @@
       "weather",
       "weather-forecast"
     ],
-    "stars": 7783,
+    "stars": 7784,
     "archived": false,
     "pushed_at": "2026-09-04T09:49:34Z",
     "homepage": "",
@@ -1043,7 +1056,7 @@
     "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
     "language": "Python",
     "topics": [],
-    "stars": 114628,
+    "stars": 114704,
     "archived": false,
     "pushed_at": "2026-08-31T17:19:19Z",
     "homepage": "",
@@ -1067,7 +1080,7 @@
       "rust",
       "text-extraction"
     ],
-    "stars": 20350,
+    "stars": 20358,
     "archived": false,
     "pushed_at": "2026-12-10T11:42:33Z",
     "homepage": "https://firecrawl.github.io/pdf-inspector/",
@@ -1099,7 +1112,7 @@
       "tui",
       "typescript"
     ],
-    "stars": 35973,
+    "stars": 35964,
     "archived": true,
     "pushed_at": "2026-11-12T08:30:31Z",
     "homepage": "http://reasonix.io/",
@@ -1133,9 +1146,9 @@
       "voice-ai",
       "whisper-alternative"
     ],
-    "stars": 9920,
+    "stars": 9924,
     "archived": false,
-    "pushed_at": "2026-12-11T07:28:20Z",
+    "pushed_at": "2026-12-14T08:52:48Z",
     "homepage": "https://huggingface.co/spaces/FunAudioLLM/SenseVoice",
     "license": "MIT",
     "starred_at": "2026-07-24T07:39:24Z"
@@ -1168,7 +1181,7 @@
       "speech-recognition",
       "speech-to-text"
     ],
-    "stars": 9007,
+    "stars": 9006,
     "archived": false,
     "pushed_at": "2026-12-01T13:24:52Z",
     "homepage": "https://pypi.python.org/pypi/SpeechRecognition/",
@@ -1186,7 +1199,7 @@
       "translate",
       "video-subtile"
     ],
-    "stars": 16779,
+    "stars": 16789,
     "archived": false,
     "pushed_at": "2026-09-12T06:20:49Z",
     "homepage": "https://www.videocaptioner.cn",
@@ -1205,7 +1218,7 @@
       "video-translation",
       "voice-cloning"
     ],
-    "stars": 19604,
+    "stars": 19622,
     "archived": false,
     "pushed_at": "2026-11-13T10:58:15Z",
     "homepage": "https://docs.videolingo.io",
@@ -1232,9 +1245,9 @@
       "self-study",
       "study-tools"
     ],
-    "stars": 40278,
+    "stars": 40329,
     "archived": false,
-    "pushed_at": "2026-12-09T14:41:07Z",
+    "pushed_at": "2026-12-13T21:21:54Z",
     "homepage": "",
     "license": "MIT",
     "starred_at": "2026-06-12T03:24:25Z"
@@ -1245,7 +1258,7 @@
     "description": "所有小初高、大学PDF教材。",
     "language": "",
     "topics": [],
-    "stars": 85784,
+    "stars": 85820,
     "archived": false,
     "pushed_at": "2026-10-26T07:05:48Z",
     "homepage": "",
@@ -1270,7 +1283,7 @@
       "tts",
       "voice-cloning"
     ],
-    "stars": 4454,
+    "stars": 4457,
     "archived": false,
     "pushed_at": "2026-11-28T06:18:43Z",
     "homepage": "https://www.moss-ai.com/models/moss-tts",
@@ -1291,9 +1304,9 @@
       "self-directed-learning",
       "tutorial"
     ],
-    "stars": 71430,
+    "stars": 71455,
     "archived": false,
-    "pushed_at": "2026-11-25T06:56:57Z",
+    "pushed_at": "2026-12-14T08:31:11Z",
     "homepage": "https://byoungd.github.io/up/",
     "license": "NOASSERTION",
     "starred_at": "2026-05-29T07:42:34Z"
@@ -1312,9 +1325,9 @@
       "openai",
       "pdf"
     ],
-    "stars": 201334,
+    "stars": 201734,
     "archived": false,
-    "pushed_at": "2026-12-03T04:59:30Z",
+    "pushed_at": "2026-12-14T08:12:46Z",
     "homepage": "",
     "license": "MIT",
     "starred_at": "2026-05-29T07:15:00Z"
@@ -1334,9 +1347,9 @@
       "mcp",
       "productivity"
     ],
-    "stars": 322094,
+    "stars": 322662,
     "archived": false,
-    "pushed_at": "2026-12-10T04:25:46Z",
+    "pushed_at": "2026-12-14T04:56:25Z",
     "homepage": "https://ecc.tools",
     "license": "MIT",
     "starred_at": "2026-05-29T06:49:02Z"
@@ -1359,9 +1372,9 @@
       "ui-design",
       "web-design"
     ],
-    "stars": 128831,
+    "stars": 129135,
     "archived": false,
-    "pushed_at": "2026-12-13T10:31:37Z",
+    "pushed_at": "2026-12-14T11:33:54Z",
     "homepage": "https://tasteskill.dev",
     "license": "MIT",
     "starred_at": "2026-05-29T06:47:53Z"
@@ -1390,9 +1403,9 @@
       "understandcode",
       "vibe-coding"
     ],
-    "stars": 96299,
+    "stars": 96377,
     "archived": false,
-    "pushed_at": "2026-12-12T11:03:44Z",
+    "pushed_at": "2026-12-13T19:53:50Z",
     "homepage": "https://understand-anything.com/",
     "license": "MIT",
     "starred_at": "2026-05-28T06:08:10Z"
@@ -1418,9 +1431,9 @@
       "workflow-automation",
       "youtube-shorts"
     ],
-    "stars": 149004,
+    "stars": 149123,
     "archived": false,
-    "pushed_at": "2026-12-13T10:08:14Z",
+    "pushed_at": "2026-12-14T08:42:25Z",
     "homepage": "",
     "license": "MIT",
     "starred_at": "2026-05-28T06:01:56Z"
@@ -1436,7 +1449,7 @@
       "hellogithub",
       "python"
     ],
-    "stars": 194824,
+    "stars": 195101,
     "archived": false,
     "pushed_at": "2026-11-27T12:50:49Z",
     "homepage": "https://hellogithub.com",
@@ -1470,9 +1483,9 @@
       "skills",
       "tree-sitter"
     ],
-    "stars": 160397,
+    "stars": 160776,
     "archived": false,
-    "pushed_at": "2026-12-12T06:51:48Z",
+    "pushed_at": "2026-12-13T21:58:48Z",
     "homepage": "graphify.com",
     "license": "Apache-2.0",
     "starred_at": "2026-05-19T09:58:51Z"
@@ -1504,7 +1517,7 @@
       "slides",
       "ui-design"
     ],
-    "stars": 32188,
+    "stars": 32257,
     "archived": false,
     "pushed_at": "2026-12-10T21:48:38Z",
     "homepage": "https://www.huasheng.ai/skills/huashu-design/",
@@ -1523,7 +1536,7 @@
       "tts",
       "video-generation"
     ],
-    "stars": 30884,
+    "stars": 30907,
     "archived": false,
     "pushed_at": "2026-06-14T12:40:58Z",
     "homepage": "https://aidc-ai.github.io/Pixelle-Video/zh",
@@ -1547,9 +1560,9 @@
       "slide",
       "slides"
     ],
-    "stars": 84279,
+    "stars": 84542,
     "archived": false,
-    "pushed_at": "2026-12-13T02:19:57Z",
+    "pushed_at": "2026-12-14T10:27:20Z",
     "homepage": "https://hugohe3.github.io/ppt-master-examples/",
     "license": "MIT",
     "starred_at": "2026-05-18T08:19:02Z"
@@ -1580,9 +1593,9 @@
       "wifi",
       "wifi-security"
     ],
-    "stars": 107205,
+    "stars": 107360,
     "archived": false,
-    "pushed_at": "2026-12-13T06:17:38Z",
+    "pushed_at": "2026-12-14T06:26:33Z",
     "homepage": "https://cognitum.one",
     "license": "MIT",
     "starred_at": "2026-05-18T08:04:40Z"
@@ -1598,7 +1611,7 @@
       "rag",
       "tutorial"
     ],
-    "stars": 89836,
+    "stars": 89916,
     "archived": false,
     "pushed_at": "2026-12-07T04:14:19Z",
     "homepage": "https://hello-agents.datawhale.cc",
@@ -1621,7 +1634,7 @@
       "typography",
       "virtualization"
     ],
-    "stars": 51189,
+    "stars": 51194,
     "archived": false,
     "pushed_at": "2026-11-25T07:02:18Z",
     "homepage": "https://chenglou.me/pretext/",
